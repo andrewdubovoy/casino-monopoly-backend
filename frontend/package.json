@@ -1,0 +1,8 @@
+{
+  "name": "monopoly-game-frontend",
+  "version": "1.0.0",
+  "description": "Фронтенд Monopoly-Style Trading Game (Vanilla JS)",
+  "scripts": {
+    "preview": "cd .. && node backend/server.js"
+  }
+}
